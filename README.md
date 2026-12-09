@@ -8,11 +8,11 @@ With a background in backend engineering, distributed systems, and identity infr
 
 ## Current Focus
 
-- AI Agents — Architecture, orchestration, and execution
-- Agent Ecosystem — MCP, Skills, and reusable capabilities
-- Context Engineering — Memory, knowledge, and context management
-- AI-native Products — Workflows, experiences, and practical applications
-- Software Engineering — Building reliable, scalable, and maintainable systems
+- **AI Agents** — Architecture, orchestration, and execution
+- **Agent Ecosystem** — MCP, Skills, and reusable capabilities
+- **Context Engineering** — Memory, knowledge, and context management
+- **AI-native Products** — Workflows, experiences, and practical applications
+- **Software Engineering** — Building reliable, scalable, and maintainable systems
 
 ## What I Believe
 
@@ -27,7 +27,15 @@ Technology evolves, but the fundamentals of problem-solving, engineering, and cr
 
 ## Selected Projects
 
-- [agent-skills](https://github.com/zzayne/agent-skills) — Reusable skills for practical AI agent workflows.
+### [Agent Skills](https://github.com/zzayne/agent-skills)
+
+Reusable agent skills for reliable, verifiable software engineering workflows.
+
+### [The World](https://github.com/zzayne/theworld)
+
+A local-first review workbench for AI-generated code, with theme-based diffs, agent context recovery, and targeted verification.
+
+*Stop time on runaway AI coding diffs.*
 
 ## Learning in Public
 
