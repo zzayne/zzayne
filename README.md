@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey, I'm Zayne. 👋
 
-<!--
-**zzayne/zzayne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · AI Thinker & Builder**
 
-Here are some ideas to get you started:
+I build software, explore AI, and turn ideas into things that work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With a background in backend engineering, distributed systems, and identity infrastructure, I explore the intersection of software engineering and AI.
+
+## Current Focus
+
+- AI Agents — Architecture, orchestration, and execution
+- Agent Ecosystem — MCP, Skills, and reusable capabilities
+- Context Engineering — Memory, knowledge, and context management
+- AI-native Products — Workflows, experiences, and practical applications
+- Software Engineering — Building reliable, scalable, and maintainable systems
+
+## What I Believe
+
+AI is not just a tool for building software, but a new way of thinking, learning, and creating.
+
+Technology evolves, but the fundamentals of problem-solving, engineering, and creativity remain.
+
+- Understand before building.
+- Keep complexity under control.
+- Turn knowledge into practice.
+- Turn experience into shared knowledge.
+
+## Selected Projects
+
+- [agent-skills](https://github.com/zzayne/agent-skills) — Reusable skills for practical AI agent workflows.
+
+## Learning in Public
+
+I believe the best way to understand something is to build with it, reflect on it, and share what I've learned.
+
+**Understand → Experiment → Build → Share**
+
+---
+
+*Stay curious. Keep building. Learn in public.*
